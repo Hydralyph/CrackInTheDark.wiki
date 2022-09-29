@@ -12,6 +12,7 @@ Crack in the Dark is a psychological horror game for Microsoft Windows (PC platf
 - Sanity
 - Lighting
 - Phone
+
 These three mechanics form the basis of our game, and are key components in our design philosophy. More on these mechanics will be listed below in the Features section.
 
 The game is currently intended to be a **First Person** experience, as horror works best with the immersion that a first person perspective provides.
