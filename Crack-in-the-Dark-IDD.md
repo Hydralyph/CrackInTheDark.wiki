@@ -1,5 +1,4 @@
-# CS205 - Interactive Design Document
-## Crack in the Dark (Working Title)
+# Crack in the Dark (Working Title)
 
 
 ### Executive Summary
