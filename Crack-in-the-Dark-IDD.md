@@ -5,7 +5,7 @@
 ADD SUMMARY HERE
 
 
-The idea of the game was to try and create a horror game that had no physical threat (i.e. nothing chasing you or fully visible), but instead try and create a scary horror game just with psychological threats.
+The idea of the game is to try and create a horror game that had no physical threat (i.e. nothing chasing you or fully visible), but instead try and create a scary horror game just with psychological threats.
 
 ## High Concept
 Crack in the Dark is a psychological horror game for Microsoft Windows (PC platforms), focused on three key mechanics, namely:
