@@ -20,7 +20,7 @@ The game is currently intended to be a **First Person** experience, as horror wo
 ## Project Parameters/Details
 **Project Duration** - To be Confirmed
 
-**Alpha Due** - 2 Weeks before end of Project (Subject to Change)
+**Alpha Due** - 1 Week before end of project (Subject to change)
 
 **Engine** - Unreal Engine 5 (Specific version likely to change during development)
 
@@ -34,15 +34,15 @@ Jesse Simpson - _Project Lead, Lead Developer_
 Jamie Adaway - _Project Manager, Developer_
 
 ### System Requirements (Subject to Change)
-Currently, these requirements will be based on the system being used to develop the game, and may change later in the project when new systems are tested.
+Currently, these requirements will be based on the lowest-end system being used to develop the game, and may change later in the project when new systems are tested.
 * **CPU** - Ryzen 7 3700X (8 Cores, 16 Threads)
 * **RAM** - 16GB (DDR4, 3200Mhz)
 * **GPU** - AMD Radeon RX 6600XT (8GB VRAM)
 * **Storage** - TBD
 
 ### Supporting Software (Subject to change, added as necessary)
-* Trello - Project Management
-* Obsidian - Documentation (Will be added to the Wiki section at a later date)
+* Trello and TeamGantt - Project Management
+* Github Wiki - Documentation
 * Git/Github - Version Control
 
 ## Gameplay Overview
