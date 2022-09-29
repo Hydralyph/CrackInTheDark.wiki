@@ -1,37 +1,37 @@
-# CS201 - Interactive Design Document
-## Chernobyl: The Four Keys (Working Title)
-
-![20220311001533_1](https://user-images.githubusercontent.com/13327355/157653116-7204dacc-b59b-4b66-8f03-9c0bad96042e.jpg)
-_Stalker: Shadow of Chernobyl - Small Village (Credit: Hydralyph)_
+# CS205 - Interactive Design Document
+## Crack in the Dark (Working Title)
 
 
 ### Executive Summary
-The game I have chosen to create for this assignment is a relatively simple 3D exploration game. The main inspirations for this game are from a mix of games. One is Stalker: Shadow of Chernobyl (World Environment, overall feel) and Slender: The Eight Pages (Gameplay), alongside some own changes to the mix.
+ADD SUMMARY HERE
 
-![Slender: The Arrival (Finding a note)](https://oyster.ignimgs.com/mediawiki/apis.ign.com/slender-the-arrival/f/f1/Slender_8Pages8.jpg)
-_[Slender: The Arrival - Finding a Note (Credit: IGN Wiki)](https://www.ign.com/wikis/slender-the-arrival/Part_2:_The_Eight_Pages)_
 
-The idea of the game is to roam the level looking for four keys that will allow you to escape the level, and win. However, there are obstacles in the way of the player which will make finding these keys difficult.
+The idea of the game was to try and create a horror game that had no physical threat (i.e. nothing chasing you or fully visible), but instead try and create a scary horror game just with psychological threats.
 
 ## High Concept
-Chernobyl: The Four Keys (Working Title) is a 3D exploration game for PC (Windows). You start in the Chernobyl power plant after the nuclear incident, and must make your way out towards the exclusion zone, finding four keys that will allow access through the destroyed zone. Can you make it out alive, or succumb to the radiation sickness and fail?
+Crack in the Dark is a psychological horror game for Microsoft Windows (PC platforms), focused on three key mechanics, namely:
+- Sanity
+- Lighting
+- Phone
+These three mechanics form the basis of our game, and are key components in our design philosophy. More on these mechanics will be listed below in the Features section.
 
-The player will roam through levels based around condensing the various areas around the Chernobyl reactors finding keys, radiation medicine, and clothing to attempt to make it to the exclusion zone border. Various challenges present themselves along the way, includng radiation, rubble, and potentially even soldiers, ordered to shoot on sight. The player may also come across collectibles to find, including letters to families and notes left behind by other survivors.
-
-The game is currently intended to be a **First Person** experience.
+The game is currently intended to be a **First Person** experience, as horror works best with the immersion that a first person perspective provides.
 
 ## Project Parameters/Details
 **Project Duration** - To be Confirmed
 
 **Alpha Due** - 2 Weeks before end of Project (Subject to Change)
 
-**Engine** - Unity (ADD VERSION)
+**Engine** - Unreal Engine 5 (Specific version likely to change during development)
 
-**Target Platforms** - Windows
+**Target Platforms** - Microsoft Windows
 
-**Programming Language** - C#
+**Programming Language** - Blueprints/C++
 
-**Team Size** - 1 (Jamie Adaway)
+**Team Size** - 2
+***Team Members**
+Jesse Simpson - _Project Lead, Lead Developer_
+Jamie Adaway - _Project Manager, Developer_
 
 ### System Requirements (Subject to Change)
 Currently, these requirements will be based on the system being used to develop the game, and may change later in the project when new systems are tested.
