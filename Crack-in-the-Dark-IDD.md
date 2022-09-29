@@ -60,58 +60,28 @@ This game is intended generally for people who enjoy exploring an environment in
 
 ## Gameplay Overview
 ### Core Functionality
-**Open Levels** - Levels are more open ended, and allow the player to explore without locking them into a linear corridor.
+##### Sanity
+The sanity system is a core gameplay system that revolves around player sanity, and various positive and negative effects stemming from it. It is primarily controlled by the lighting system, which will be explained later. Full depletion of sanity is the main cause of a game over, but not the only one, and it recover slower than it drops.
 
-**The Four Keys** - The player must locate and collect four keys, which will allow them passage past the exclusion zone, and to relative safety. Without these keys, the players fate will only be death inside the hell of Chernobyl.
+##### Lighting
+The lighting system is another important core feature, as it directly affects sanity and the players ability to see. In dark areas with low light, Sanity will drop accordingly, and when moving back into lit areas sanity will slowly return. This also means that the light from the flashlight on the phone can affect the sanity, albeit by a smaller amount. Additionally, the lighting can be used to create visual hallucinations using shadows and other techniques.
 
-**Radiation System** - The Players radiation level slowly ticks up over time, with certain areas/objects making this faster or slower, meaning there is purpose to entering and searching buildings and areas for radiation medicine and thicker clothing. Creates a system where transit outside is necessary but dangerous, and has to be managed.
+##### Phone (w/ Notes and Flashlight app)
 
-**Enterable Buildings** - The player can enter buildings to search for radiation medicine and clothing to improve their survival chances. They also can shelter from the worst of the radiation inside, although they should be wary of some buildings, for radiation sources can lurk anywhere.
-
-**Enemy Troops System (Stretch Goal)** - Nondescript soldiers are stationed the border of the exclusion zone and major roads, with orders to shoot on sight. The player will have to avoid these merchants of death to get out alive.
 
 ### Secondary Features (Not Finalised)
-* Radiation Detector
-* Collectables (Letters/Notes)
-* Achievements (Stretch Goal)
-* Inventory System (Stretch Goal, For Medicine and Clothing)
+ADD ANY SECONDARY FEATURES
 
 ## UI
-I am intending for UI to be a relatively simple affair, with only some colour palette and effect choices applied. The ingame HUD will have a green hue/tint around its text and UI elements, to emulate a 1980's style terminal/computer interface. Also meshes well with the radiation aspect.
+EXPLAIN UI STYLING CHOICES
 
 ## Wireframes
 Most items in these wireframes are subject to change, and are of course placeholders.
 
-**_Main Menu_**
-
-Notes:
-1. Continue will be greyed out if there is no current save file.
-2. Showing the last played level in the background is subject to change.
-
-![Wireframe Main Menu](https://user-images.githubusercontent.com/13327355/157676165-4ff4f5b8-7097-4a62-9dea-143c36217511.png)
-
-**_Options Menu_**
-
-Notes:
-1. More options may be added as development progresses, and may require some sort of tab system, not shown here. This is however, unlikely.
-
-![Wireframe Options Menu](https://user-images.githubusercontent.com/13327355/157676363-9f22e015-f5b2-4adf-9524-c78cea4bd997.png)
-
-**_Pause Menu_**
-
-Notes:
-1. "Return to Title" is how the player accesses the main menu, whereas "Exit" closes the game. May be prudent to pop a confirmation box up for "Exit".
-
-![Wireframe Pause Menu](https://user-images.githubusercontent.com/13327355/157795804-921a2778-da17-4896-b00c-32c82546d4d0.png)
-
-**_Ingame HUD_**
-
-Notes:
-1. This is very much a prototype wireframe, and may change during developement.
-
-![Wireframe Ingame HUD](https://user-images.githubusercontent.com/13327355/157795829-a0799bc0-2a59-43f6-82f4-e21153ecab5e.png)
 
 # Links
-**_[Figma Board - UI Prototyping](https://www.figma.com/file/wXWn1P0XLd6jzi6skpz5od/CS201---Chernobyl%3A-The-Four-Keys-(Working-Title)?node-id=0%3A1)_**
+**_[Figma Board - UI Design](https://www.figma.com/file/rBWZwWfbdYDv31My4rS1gG/Crack-in-the-Dark-UI-%2F-UX-Testing-Grounds?node-id=0%3A1)_**
 
-**_[Trello Board - Project Management](https://trello.com/invite/b/NeamQENu/736aa3a54dba1bfb598245530ba8dfd4/cs201-chernobyl)_**
+**_[Figma Board - UI Prototyping](https://www.figma.com/proto/rBWZwWfbdYDv31My4rS1gG/Crack-in-the-Dark-UI-%2F-UX-Testing-Grounds?node-id=11%3A289&starting-point-node-id=11%3A289)_**
+
+**_[Trello Board - Project Management](https://trello.com/invite/b/0oD0IRav/a03663ea8ac16f14535e3a3da64e31ec/cs205-crack-in-the-dark)_**
