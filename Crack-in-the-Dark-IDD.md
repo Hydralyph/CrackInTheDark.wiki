@@ -45,19 +45,6 @@ Currently, these requirements will be based on the system being used to develop 
 * Obsidian - Documentation (Will be added to the Wiki section at a later date)
 * Git/Github - Version Control
 
-## Target Audience
-This game is intended generally for people who enjoy exploring an environment in search of something whilst managing player health etc, Ages 15-30.
-
-**Primary Audience**
-* No Gender Specified
-* Ages 15-30
-* Plays and enjoys games where exploration is a major factor
-
-**Secondary Audience**
-* No Gender Specified
-* Ages 31 and up
-* Small experience in exploration in video games
-
 ## Gameplay Overview
 ### Core Functionality
 ##### Sanity
